@@ -24,4 +24,19 @@ What was once unknown territory and a little bit of magic, is now something I us
 
 ## Handling of undefined values? try catch? Default value? 
 
+## Practical examples 
+### React side-project
+```javascript
+export async function getServerSideProps (context) {
+    const { country: country_param } = context.query
+    const { data:[country_data] } = await axios.get(`https://api.covid19api.com/country/${country_param}/status/confirmed/live?from=2020-06-23T00:00:00Z&to=2020-06-24T00:00:00Z`)
+    console.log('Country', country_data)
+
+    return {
+        props: {
+            country_data,
+        }
+    }
+}
+```
 
