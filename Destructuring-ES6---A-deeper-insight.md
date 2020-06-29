@@ -49,13 +49,26 @@ Okay and now we use that data in action to render it.
 export default function Country ({ country_data: { Country, Cases } }) {
  
     return (
-        <main>
-       <h1>{Country} has {Cases} cases of covid-19</h1>
-       {/* <h2>Message is: {msg}</h2> */}
+       <main>
+         <h1>{Country} has {Cases} cases of covid-19</h1>
        </main>
     )
 }
 ```
 
-But, hold on, we're not there yet. Okay, we expect country_data to hold Country and Cases, but what if country_data is a unexpected value or absence of a value? What if the API is down? What if ```Cases``` turned into ```cases``` for instance? Then your program crashes.
+But, hold on, we're not there yet. Okay, we expect country_data to hold Country and Cases, but what if country_data is a unexpected value or absence of a value? What if the API is down? What if ```Cases``` turned into ```cases``` for instance? Then your program crashes. Because we destructure what we expect, but we don't have a fallback for when we get the unexpected.
+Of course, there are multiple ways in multiple places to validate the data you're retrieving and to check if it's not a bad, empty or different response.
+For instance: 
 
+1. Handle errors with .catch in a try catch for instance
+2. You could check the response code
+3. Etc. etc. 
+
+But I'm aiming for something different. Because we're talking about destructuring and not error handling in general. 
+There might be better places and ways to cover this, but this is just a mere example of fallbacks within destructuring. 
+
+So here we could use default values, for when the actual property is not accessible: 
+```javascript
+export default function Country({
+    country_data: { Country = 'Your default', Cases = 'No cases' },
+```
