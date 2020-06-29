@@ -31,6 +31,7 @@ Scrum and agile, how we forget what it's really about and how we are supposed to
 * Vue Evan You
 
 
-### NLP Google Boonstra H
+### Audio streaming using web RTC for building your own voice AI's - Lee Boonstra - Applied AI engineer and dev advocate at Google
+
 * Vue animation
 Check boekje voor meer
