@@ -26,6 +26,9 @@ What was once unknown territory and a little bit of magic, is now something I us
 
 ## Practical examples 
 ### React side-project
+No, React itself has nothing to do with destructuring. This is just a side project of mine with a practical example of destructuring assignments.
+
+So, I started out with this:
 ```javascript
 export async function getServerSideProps (context) {
     const { country: country_param } = context.query
@@ -40,18 +43,19 @@ export async function getServerSideProps (context) {
 }
 ```
 
+Okay and now we use that data in action to render it. 
+
 ```javascript
-export default function Country ({country_data: { Country, Cases } = { }, msg}) {
-    // const {Country, Cases} = country_data
+export default function Country ({ country_data: { Country, Cases } }) {
+ 
     return (
         <main>
-        {/* <pre>{ JSON.stringify(country_data, null, 2) }</pre> */}
-        
-        
        <h1>{Country} has {Cases} cases of covid-19</h1>
        {/* <h2>Message is: {msg}</h2> */}
        </main>
     )
 }
 ```
+
+But, hold on, we're not there yet. Okay, we expect country_data to hold Country and Cases, but what if country_data is a unexpected value or absence of a value? What if the API is down? What if ```Cases``` turned into ```cases``` for instance? Then your program crashes.
 
