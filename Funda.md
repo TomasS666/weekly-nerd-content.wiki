@@ -1,4 +1,13 @@
-* Funda, how hard it is to manage a team. How i tried, because i thought i never taken on the task of leading 8 people.
+## Intro
+We got invited to Funda to participate in a workshop that took about 2 hours. Lars Douwe Schuitema is a front-end developer there. He was the host, welcomed us all and did a talk about himself and about Funda. 
+
+## Workshop 
+
+## SCRUM crash course (5 min)
+* Went fast, was a good pitch but you know, 5 min., it's hard to recall exactly what was told, but I tried to transfer the key takeaways to my team. 
+It was pretty hard from the start because there was someone from Funda to help along, but it wasn't clear what he was supposed to do, what I was supposed to do with him or he with me. So 
+
+Funda, how hard it is to manage a team. How i tried, because i thought i never taken on the task of leading 8 people.
 How you don't have time left to code and do stuff yourself
 How messy it is, how there are good teammembers, listening to each other and how there are some sleepers that miss the boat and how they drag the entire team down.
 
