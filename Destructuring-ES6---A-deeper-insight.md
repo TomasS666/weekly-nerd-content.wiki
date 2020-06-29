@@ -40,3 +40,18 @@ export async function getServerSideProps (context) {
 }
 ```
 
+```javascript
+export default function Country ({country_data: { Country, Cases } = { }, msg}) {
+    // const {Country, Cases} = country_data
+    return (
+        <main>
+        {/* <pre>{ JSON.stringify(country_data, null, 2) }</pre> */}
+        
+        
+       <h1>{Country} has {Cases} cases of covid-19</h1>
+       {/* <h2>Message is: {msg}</h2> */}
+       </main>
+    )
+}
+```
+
