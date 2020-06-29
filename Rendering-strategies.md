@@ -1,0 +1,1 @@
+. Ssr, cs, prerender met brug naar Jamstack, hybrid, pros cons, next nuxt? Of los?
