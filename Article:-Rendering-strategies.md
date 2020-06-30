@@ -18,3 +18,8 @@
 
 * Next experiment server side props
 Same idea
+
+
+
+## References
+[Client-side vs Server-side vs Pre-rendering for Web Apps](https://www.toptal.com/front-end/client-side-vs-server-side-pre-rendering)
