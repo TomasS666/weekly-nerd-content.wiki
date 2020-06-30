@@ -1,6 +1,7 @@
 ## Table of contents
 
 ## Intro
+Somewhere during the first weeks of the minor, Joost Faber caught my attention on Slack. He had tickets for the Frontend Love conference.
 * Tickets from Joost, thanks again
 * Opertunnity you can't let that one slide
 * My expaction
@@ -27,6 +28,12 @@ Scrum and agile, how we forget what it's really about and how we are supposed to
 * EU laws
 * How it made more and more sense during BT and webdesign
 * cool extra challenge
+
+
+## We expected one wonderful day, we got more
+During the breaks of the first day, we met up with Joost at his stand where he was promoting the new frontend education programme. We helped him out by spreading the word a bit and handing out flyers and spreading them to gain more attention. The least we could do for Joost.
+
+We talked to Joost en we watched his stand while he went ahead and explored the area himself. We ate something behind the stand and we're just talking a bit. All of the sudden some people came and looked to find some info beyond the flyers. No idea who they were honestly at first. Because there were thousands of people honestly. It was a little embarrassing because I was just finishing my food. I cleared my mouth fast and cleaned my hands within seconds to respond to them with a good handshake. That's when I found out it was talking to the organisers of Frontend Love. I thought... (Tomas, come on man, why didn't you know, get yourself together). Yes, also a human, just like me, still it struck me a little because seconds before I was just casually eating my hamburger while talking with Deanna. So, it was a pleasant surprise. We had a good talk. About the new frontend education programme and about how we experienced the conference, that it was so cool, so many things to take away, so useful and just good vibes. When they noticed that enthusiasm, they asked us if we we're in for the full three days. We told them that we thought the ticket was just for the day. Then they ad
 
 ### State of Vue
 * Vue Evan You
