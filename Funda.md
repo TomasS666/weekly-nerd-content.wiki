@@ -1,5 +1,5 @@
 ## Intro
-We got invited to Funda to participate in a workshop that took about 2 hours. Lars Douwe Schuitema is a front-end developer there. He was the host, welcomed us all and did a talk about himself and about Funda. 
+We got invited to Funda to participate in a workshop that took about 2 hours. Lars Douwe Schuitema is a front-end developer there. He was the host, welcomed us all and introduced himself and did a talk about Funda. 
 
 ## Workshop 
 
