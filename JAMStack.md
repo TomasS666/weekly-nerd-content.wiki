@@ -30,5 +30,9 @@ The web, development of the web, why is what was supposed to make things more si
  - alongside that, different connectivity, different devices, etc
 
 ## Tom Preston Werner (co-founder of this big guy you're on now, Github)
-Tom Preston Werner came along and did a talk about RedwoodJS a new highly opinionated framework which embraces the JAMStack 
+Tom Preston Werner came along and did a talk about RedwoodJS a new highly opinionated framework which embraces the JAMStack. To be honest, this talk felt a little more corporate. Not in a bad way, but it was about RedwoodJS and not about JAMStack in general.
+
+_'The frontend consists of React which talks via GraphQL to the backend which runs on AWS lambdas'_ [https://github.com/redwoodjs/redwood](https://github.com/redwoodjs/redwood)
+
+A fun detail to Tom's talk was the batmobile in the background. The idea came to my mind that the ultimate goal as a succesful web developer / software engineer would have to be to own a Batmobile. Or at least have one as a virtual background. It was hard to avoid it either way and slowly commenters became aware too and RedwoodJS had to share the attention with the black Bat unit in the background.
 
