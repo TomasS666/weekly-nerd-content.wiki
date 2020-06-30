@@ -30,8 +30,10 @@ Same idea
 
 
 ## Further Reading
+[Behind the Rise of JavaScript Front-end Frameworks](https://www.welcometothejungle.com/en/articles/btc-javascript-frontend-frameworks)  
 [Website with blog and portfolio using Vue.js + Nuxt + Markdown](https://nuxt-markdown-blog-starter.netlify.app/blog/blog-using-vue-nuxt-markdown)  
 https://hackernoon.com/an-overview-of-server-side-and-isomorphic-async-rendering-hr743bsa
+
 
 ## Own related resources / projects
 [Performance SSR at runtime vs serving prerendered file](https://github.com/TomasS666/progressive-web-apps-1920#lighthouse-audits-and-other-performance-related-things)  
