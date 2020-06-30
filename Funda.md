@@ -13,25 +13,23 @@ I never really done something like that. I go along with the team usually. But I
 The scrum masters started off together with an actual scrum master at Funda. We didn't have much time. He gave us a 5 min. crash course on working agile and our role within the team.
 
 The crash course went fast, was a good pitch but you know, 5 min., it's hard to recall exactly what was told, but I tried to transfer the key takeaways to my team. 
+
+## Back to the team
 It was pretty hard from the start because there was someone from Funda to help along, but it wasn't clear what he was supposed to do, what I was supposed to do with him or he with me. So to be honest, it felt a little awkward and it made me insecure some moments because I had the crash course, but in the meantime they my team sat down and had probably a more proper introduction to the extra help from Funda and the assignment itself (which was also not really true, it was all a bit chaotic I heared afterwards). 
 
 So extra help is always good, but his role wasn't really clear and confused me and people yelling through the whole building, team members that didn't have basic things installed they were initially instructed to install... It all caught me a little off-guard as well. So, I decided to try to be as clear as possible, attention span was very short for some I already observed and there was enough distraction already. 
 
-How hard it is to manage a team. How i tried, because i thought i never taken on the task of leading 8 people.
-How you don't have time left to code and do stuff yourself
-How messy it is, how there are good teammembers, listening to each other and how there are some sleepers that miss the boat and how they drag the entire team down.
+So I tried to explain a bit about the most important things within the agile approach. With the help of others tried to chop up the team into smaller units of people so they could work on tasks together. For some this was a really good combo, because some were already very good in development where some others weren't, same for design and this way they also learned from each other. For others it was less of a good combo because for instance, one of three was figuring it all out himself, excluding the others a bit, refusing to share knowledge, but rather being focused on figuring it out alone. This way when I was away to talk to other scrum masters, some people didn't even get the chance to get along good in the meantime.
 
-How big our goals are and how unrealistic they are.
+I figured between the managing, the small meetings with the scrum masters in between, getting on the same line, everything, ... I'd get the chance to work on a feature and code a bit myself. But no chance, once I was behind my laptop and had a second to think about something design related, there were 4 more things going down where I had to jump in.
 
-How messy it can get with unorganized teamleads running around and how some push it through too much and think they're at the right end from the beginning while others are more open to get on with it together.
+This illustrated for me how how messy it was. Things were under control but a second later something else would go wrong. I can't split myself in 10 pieces and be everywhere. And I expected some to be a little more self efficient, a little more flexible, taking more initiative the small moments they wouldn't have my attention. I'm not a kindergarten teacher. 
 
-How everything kinda fails when not everyone is on board. Slowing everything down.
+There were good teammembers, listening to each other and there were some sleepers that missed the boat and dragged the entire team down. Fortunately there were members that did help out and did what they can, even when I was talking to other scrum masters.
 
-How I got scrum instructions but didn't consider time for things like people not having Npm up and running, things going wrong, knowledge gap for some and how some members really took others down with them too. And how hard it is to manage that.
+I realized people deliberately going against the stream made me upset a bit. Not talking about feedback, criticism or anything like that. But just deliberately not wanting to participate, deliberately not listening while we are talking within a team, deliberately holding up and not putting in effort to slow it down.
 
-Was stressing, i realized people deliberately going against the stream made me upset a bit. Not talking about feedback, criticism or anything like that. But just deliberately not wanting to participate, deliberately not listening while we are talking within a team, deliberately holding up and not putting in effort to slow it down.
-
-I learned that it's really annoying, but that i should let it go a little more and focus on the participating members. Although it's hard because the people who were slowing things down deliberately were distracting participating members as well.
+I learned that it's really annoying, but that I should let it go a little more and focus on the participating members. Although it's hard because the people who were slowing things down deliberately were distracting participating members as well.
 
 ## Short presentation
 If I'm honest, I didn't really look forward to presenting the stuff we had done. Because we didn't have something concrete to show and I didn't want to disappoint the team or Lars and Funda. I just sat out the presentations a bit nervous and was thinking about what was important to tell. I figured it wasn't the most easy time, but through that I've learned a lot and I think people who were actually following along did as well. So to me those were important lessons I took away and although it feels a little uncomfortable to tell to a group of 40/50 people, I did it anyway because I realized that was what mattered during this workshop, not the end product nor features per se, but the way to accomplish them.
