@@ -1,5 +1,7 @@
 ## Table of contents
 
+# Frontend Love 2020, day 1
+
 ## Intro
 Somewhere during the first weeks of the minor, Joost Faber caught my attention on Slack. He had tickets for the Frontend Love conference.
 * Tickets from Joost, thanks again
@@ -37,15 +39,13 @@ We talked to Joost en we watched his stand while he went ahead and explored the 
 
 I thought about it a moment, because I have to say talks from 09:00 till around 18:00 or later are quite exhausting as well. You sit still and you listen. It's a great experience but you're afterwards you're pretty cooked. But then I thought, with a good night of rest, this will be great and I can't let this oppertunity slip. So I went there the second day as well and for the third day (which were mostly 
 
-### State of Vue
-* Vue Evan You
+# State of Vue
+
+## Speakers and more indept subjects
+
+### Vue Evan You
 * Cool story, harder to follow along when you're not too familiar with deeper concepts of Vue.
 * Now I am in the meantime
-
-
-### Audio streaming using web RTC for building your own voice AI's - Lee Boonstra - Applied AI engineer and dev advocate at Google
-
-* Vue animation
 
 
 ### Dude met hiphop lyrics NLP
