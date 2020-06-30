@@ -7,9 +7,14 @@
 
 * Critical rendering path
 
-* Caching 
+* Fastest, prerendered, caching with SW and caching in general, but how it's not always the best choice, especially when you have user specific data, a lot of dynamic data with querying and everything. I learned it's not bad to chose other options, just keep accesibility, SEO, performance, UX etc. in mind and make a choice. If it doesn't serve earth's population, so be it, try to get as far as possible, but it's all about choices based on research.
 
 * Prerendered pages and how I did that myself during 
 
+* Nuxt and how it's better
+** Nuxt modes, SPA and universal
+
 * Nuxt asyncData, serverMiddleware
-* Next experiment server side props.
+
+* Next experiment server side props
+Same idea
