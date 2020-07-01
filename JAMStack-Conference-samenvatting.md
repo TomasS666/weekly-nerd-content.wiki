@@ -1,24 +1,3 @@
-# JAMStack
-## Definition
-**JAMStack** stands for _**J**avascript **A**PI's and **M**arkup_
-
-## What is it now exactly?
-
-## How did it originate
-
-## How did it become so popular?
-
-## My misconception of JAMStack at first
-I initially had the idea that the core concept of the JAMStack was prerendering markup. But it's not only that and it's a little different.
-
-## JAMStack pro's & con's
-
-
-
-## Cases where JAMStack can shine and where it doesn't
-* Creator
-* used for weekly, how, install, core ideas done
-
 ## JAMStack conference
 
 ## Mathias biilmann (creator of Netlify)
