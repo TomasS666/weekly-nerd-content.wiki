@@ -233,3 +233,11 @@ So here we could use default values, for when the actual property is not accessi
 export default function Country({
     country_data: { Country = 'Your default', Cases = 'No cases' },
 ```
+
+That's it for now, I hope you've got a basic understanding of destructuring. I got off on the wrong foot, got a first wrong impression which kinda made it magic for a long time before I had time to dive in and find out it's not that hard at all, and it's really useful.
+
+## Further reading and resources
+[MDN Definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)  
+[Rename & Destructure Variables in ES6](https://wesbos.com/destructuring-renaming)  
+[Understanding Destructuring, Rest Parameters, and Spread Syntax in JavaScript](https://www.digitalocean.com/community/tutorials/understanding-destructuring-rest-parameters-and-spread-syntax-in-javascript#:~:text=Destructuring%20is%20used%20to%20create,an%20indefinite%20number%20of%20values.)  
+[Rest parameters and spread syntax](https://javascript.info/rest-parameters-spread)  
