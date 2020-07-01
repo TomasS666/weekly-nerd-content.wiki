@@ -12,14 +12,41 @@ Let's say you have a object like the following:
 
 ```javascript 
 const programmer = {
-      firstName: "Tomas",
+      name: "Tomas",
       age: 24,
-      backend-langs: ['PHP', 'NodeJS', 'Python'],
-      front-langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
+      backend_langs: ['PHP', 'NodeJS', 'Python'],
+      front_langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
 } 
 ``` 
 
-Now you have a template in which you want to say: 'Tomas is 24 and knows languages like
+Now you need a template to output the following: 
+```Tomas is 24 and knows backend languages like PHP and NodeJS, and frontend languages like HTML5, CSS3 and Javascript (ES6^)```
+
+Now to start off, with my name and age. I'd usually do something like this: 
+
+```javascript 
+const name = programmer.name
+const age = programmer.age
+```
+or
+
+```javascript 
+const name = programmer['name']
+const age = programmer['age']
+```
+
+Okay but then, we have a format where we want only the first 2 backend languages to be displayed, because there could be many, we just want the first 2 in this case, and let's pretend that for the frontend languages we want everything besides the first item (don't ask me why, it's just an example).
+
+To get the first two items of the backend languages, last year, I'd have done something like this:
+
+Okay let's start with the most ugly way, hey we all started somewhere
+
+const firstLang = programmer['backend_langs'][0]
+const secondLang = programmer['backend_langs'][1]
+
+```javascript
+const backend_langs = programmer['backend_langs'].filter((lang, i) => i < 2 )
+```
 
 ## Objects 
 
