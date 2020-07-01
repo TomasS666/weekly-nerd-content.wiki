@@ -92,6 +92,30 @@ Okay, so see it like this, we first need to get into the backend_langs and from 
 
 Okay so stay with me. 
 
+Now we don't want the first item, we want the first two: 
+
+```javascript
+const { backend_langs: [first, second] } = programmer
+```
+
+So, now imagine this, the second item with the index of 1 is NodeJS, so if you imagine ```['PHP', 'NodeJS', ...]``` and ```[first, second]``` first is now PHP and second is now NodeJS.
+
+Perfect, now we have the first and second item of the array.
+
+
+## Ending result
+
+```javascript
+const {
+  name,
+  age,
+backend_langs: [first_BE_lang, second_BE_lang],
+frontend_langs: [, ...others_FE_langs]
+} = programmer 
+
+console.log(`
+```
+
 
 ## Objects 
 
