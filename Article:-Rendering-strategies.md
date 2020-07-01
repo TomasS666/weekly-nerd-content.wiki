@@ -88,6 +88,8 @@ Another disclaimer: these tests are just lighthouse audits. They can help with i
 There is not something that's bad or good without a reference. Whether you use prerendering, SSR, client-side rendering or a mix of both us totally depending on your case. You should carefully think about it, but when you can't decide and we're not talking about a production website, I would suggest just trying it out yourself. You can also read related sources below, but some might be opionated, so in the end, it's all about your decisions.
 
 ## References
+Jungle, W. T. T. (2020, 5 mei). Behind the Rise of JavaScript Front-end Frameworks. Geraadpleegd van [https://www.welcometothejungle.com/en/articles/btc-javascript-frontend-frameworks](https://www.welcometothejungle.com/en/articles/btc-javascript-frontend-frameworks)
+
 [Client-side vs Server-side vs Pre-rendering for Web Apps](https://www.toptal.com/front-end/client-side-vs-server-side-pre-rendering)  
 [Isomorphic (Universal) JavaScript](https://medium.com/commencis/isomorphic-universal-javascript-496dc8c4341a)  
 [Nuxt - asyncData docs](https://nuxtjs.org/guide/async-data/)  
