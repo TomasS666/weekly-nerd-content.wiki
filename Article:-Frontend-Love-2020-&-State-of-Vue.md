@@ -70,13 +70,16 @@ I thought about it a moment, because I have to say talks from 09:00 till around 
 * Cool story, harder to follow along when you're not too familiar with deeper concepts of Vue.
 * Now I am in the meantime
 
-
+## My coolest experience
 ### Dude met hiphop lyrics NLP
 * Was just awesome
 * Came just in time, was a great entertainer and this way he really got his point accross, kept the audience connected and interactive and ready for more talks
-* 
 
-## Coolest stuff today
-## Key takeaways and learnings
+And besides that, Kitze and Lee Boonstra left a big impression on me. Kitze by his way of talking, presenting, his humor yet the way I think he is right. That made Kitze's talk and impression unique. Lee Boonstra had a really cool talk about 
 
 ## Reflection 
+These two days we're very useful, cool, fun, a learning experience and sometimes exhausting as well, but it was so worth it. It opened my eyes. I really loved the combination of just diving into code with some speakers, to speakers who talked more about who we are as developers and what kinda softskills we have and how we develop them to speakers who transfered their story in a very cool and instense interactive way. That all together made it the perfect two days. 
+
+That being said, I thought the first day felt better. Maybe because the second day was about Vue and only about Vue and in some talks it was harder to get along. While the first day there it was more general and it the topics were more general.
+
+Thanks again Joost for the tickets, I had an amazing time and the others as well.
