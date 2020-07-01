@@ -79,10 +79,9 @@ Evan You, creator of Vue was there to kick-off the day with his introduction to 
 ## My coolest experience
 ### Dude met hiphop lyrics NLP
 ![hiphop](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/hiphop.jpeg)
-* Was just awesome
-* Came just in time, was a great entertainer and this way he really got his point accross, kept the audience connected and interactive and ready for more talks
+Came just in time, was a great entertainer and this way he really got his point accross, kept the audience connected and interactive and ready for more talks
 
-And besides that, Kitze and Lee Boonstra left a big impression on me. Kitze by his way of talking, presenting, his humor yet the way I think he is right. That made Kitze's talk and impression unique. Lee Boonstra had a really cool talk about 
+And besides that, Kitze and Lee Boonstra left a big impression on me. Kitze by his way of talking, presenting, his humor yet the way I think he is right. That made Kitze's talk and impression unique. Lee Boonstra had a really cool talk about making your own voice assistant. It's funny that later on during the OBA assignment I came accross the same subject. That really stuck to me. Also, I don't know, when I think about a Google engineer, somehow I think of a evil genius ruling the world, but Lee proved me wrong, of course we are all people, but her whole talk was super cool and it felt like she had a great personality and a same passion for development as I can feel and many others felt there.
 
 ## Reflection 
 These two days we're very useful, cool, fun, a learning experience and sometimes exhausting as well, but it was so worth it. It opened my eyes. I really loved the combination of just diving into code with some speakers, to speakers who talked more about who we are as developers and what kinda softskills we have and how we develop them to speakers who transfered their story in a very cool and instense interactive way. That all together made it the perfect two days. 
