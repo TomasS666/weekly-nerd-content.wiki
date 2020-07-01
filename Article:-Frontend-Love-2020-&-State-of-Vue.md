@@ -17,6 +17,7 @@ On the way there I already found the others one by one. We got in, had coffee, t
 ## Speakers and more indept subjects
 
 ### Sander Hoogendoorn - Chief architect at Quby
+![sander hoogendoorn](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/sanderhogedoorn.jpeg)
 Sander made a really inspiring start with his talk and I was totally going along in his story. It wasn't about plain programming or code, but how we are as developers and designers and why we do what we do and how we can move forward in a constantly changing world.
 
 The times are changing and faster than ever. Sander talked a little about Moore's Law, _oore's law is the observation that the number of transistors in a dense integrated circuit (IC) doubles about every two years._ - [Definition by Wikipedia](https://en.wikipedia.org/wiki/Moore%27s_law)
@@ -28,7 +29,14 @@ Sander said, we add more features, we cope with legacy code and in the end it's 
 According to him we take the whole concept of working agile wrong. That's also something stupid. Not the idea of agile working, but that it works for a company and then everyone has to adopt it per definition and make it a standard because it's hip, not because it actually works. I've had enough of occasions where I worked in a team at work or for school or alone with others. Different experiences, different cases and different approaches, from kanban boards in Jira, to Monday, Trello, Github, all at once as well, it's insane. It can work, but you need more than only a ticket board and I don't think it needs a little flexibility. And as a company you should actually understand what agile working means, etc. etc.
 
 Anyway, that's a little bit of what I encountered, back to Sander, because what is his idea about agile working and SCRUM and other methods.
-Well, Sander says we are still thinking too big. He thinks we should deliver even smaller
+Well, Sander says we are still thinking too big. He thinks we should deliver even smaller.
+
+He thinks we need to work in smaller teams, make one feature a time, as small as possible. According to him, we need to stop this nonsense by wanting to do everything at once, "stop doing projects" he said. "Do it in chunks, make everything as small as you can, smaller => faster => better, and do it in even smaller cycles, not sprints of a week, no sprints of a day." He also said that we love estimating how long stuff takes, but it is not effective, we can improve this whole workflow by just taking things day by day. 
+
+Sander believes that traditional agile doesn't solve modern problems in the fast changing world of development. Aside from that, he thinks that the 9 to 5 paradigm puts work in front of your personal life, and that it doesn't work, it has been proved. The mind of a creative person doesn't work well with that.
+
+#### Autonomy and self-organisation is key (does not mean mandatory fun)
+
 
 
 ## Connection to webdesign, UCD, actually design in general 
@@ -47,8 +55,8 @@ This time when I listen to Sander his story of delivering smaller features faste
 
 
 ### Practical A11Y for web apps (Bob Bijvoet - Frontend tech lead at ING)
-#### Accessibility in SPA's
-(bruggetje terug naar Nuxt, SSR etc.)
+![no aria](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/ing-dont-use-aria.jpeg)
+
 * EU laws
 * How it made more and more sense during BT and webdesign
 * cool extra challenge
@@ -70,6 +78,7 @@ Evan You, creator of Vue was there to kick-off the day with his introduction to 
 
 ## My coolest experience
 ### Dude met hiphop lyrics NLP
+![hiphop](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/hiphop.jpeg)
 * Was just awesome
 * Came just in time, was a great entertainer and this way he really got his point accross, kept the audience connected and interactive and ready for more talks
 
