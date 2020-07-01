@@ -11,9 +11,9 @@ Until I was surprised that Joost actually had tickets left over and did a second
 
 Anyways, I was glad to discover I got the chance anyway with some good company. Robert, Deanna and the second day Kris as well. 
 
-* Tickets from Joost, thanks again
-* Opertunnity you can't let that one slide
-* My expaction
+I went there in the morning pretty early, left home around 05:30 so I'd have time to get there, find my way there and just have some time left for coffee and to take a look around already. 
+
+On the way there I already found the others one by one. We got in, 
 
 ## Speakers and more indept subjects
 
