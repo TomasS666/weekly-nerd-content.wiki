@@ -36,6 +36,15 @@ He thinks we need to work in smaller teams, make one feature a time, as small as
 Sander believes that traditional agile doesn't solve modern problems in the fast changing world of development. Aside from that, he thinks that the 9 to 5 paradigm puts work in front of your personal life, and that it doesn't work, it has been proved. The mind of a creative person doesn't work well with that.
 
 #### Autonomy and self-organisation is key (does not mean mandatory fun)
+Sander things that fewer rules seem to work. More self organisation. He gave a funny but accurate example. In Indonesia, (I have been there myself, he is totally right) there are places where there are little to no traffic signs. Yet, everything goes pretty well right? I haven't seen any accidents, everything goes perfect. Doesn't mean there aren't any accidents, but it goes well. On the opposite side, when you introduce over regulation, it can overwhelm, it can confuse, and BAM, cars crash. There you have it.
+
+So what does agile mean then?
+* To think for yourself
+* Accept that we are not in a world that is very planable
+* Solve one small problem every day
+
+And that's good agile working according to Sander.
+
 
 
 
