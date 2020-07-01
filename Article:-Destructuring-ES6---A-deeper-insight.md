@@ -11,12 +11,15 @@ Okay, it's more elegant to me because it's less verbose. But besides that, let m
 Let's say you have a object like the following:
 
 ```javascript 
-const person = {
-      firstName: "Tomas, 
-    
-
+const programmer = {
+      firstName: "Tomas",
+      age: 24,
+      backend-langs: ['PHP', 'NodeJS', 'Python'],
+      front-langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
 } 
 ``` 
+
+Now you have a template in which you want to say: 'Tomas is 24 and knows languages like
 
 ## Objects 
 
