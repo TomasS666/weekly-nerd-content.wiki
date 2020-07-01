@@ -27,7 +27,34 @@ Nuxt has two primary rendering modes which are Universal and SPA. A Single Page 
 * When you create a Nuxt project, you can choose between a SSR or a static site target. This means whether you want to Server side render or go fully static.
 
 ### Nuxt asyncData
+This text / cite is mine. It can be found in the [Meesterproef Repo product bio of Tomas](https://github.com/Ramon96/aria-1920/wiki/Product-Biography-and-refection-Tomas-Stolp#and-then-it-struck-me-i-understood-the-asyncdata-cycle)
+
+I'm using it because the way I wrote it was a little less abstract to myself relative to the docs.
+
+_If you enter a page directly the first time you enter it again and the asyncData method is defined, the data and the logic within there gets handled on the server and send back to the client._
+
+_If however you enter that page via a link, the request is taking place in the client but to our server which does the same actions, sends back the parsed HTML snippet and gets merged with the current state._
+_**- Tomas Stolp, 2020**_
+
+This is something I tried to fix in the end, but with two days left we had more to focuss on like bugs, styling details and documentation.
+
 ```javascript
+<script>
+import axios from 'axios'
+export default {
+  async asyncData () {
+
+    const { data: countries } = await axios.get(
+        'https://api.covid19api.com/countries'
+    )
+
+    return {
+      countries
+    }
+  }
+}
+</script>
+```
 
 ### Nuxt serverInit
 Nuxt also provides a way to handover data 
