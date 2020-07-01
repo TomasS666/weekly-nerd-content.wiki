@@ -9,7 +9,7 @@
 
 * Fastest, prerendered, caching with SW and caching in general, but how it's not always the best choice, especially when you have user specific data, a lot of dynamic data with querying and everything. I learned it's not bad to chose other options, just keep accesibility, SEO, performance, UX etc. in mind and make a choice. If it doesn't serve earth's population, so be it, try to get as far as possible, but it's all about choices based on research.
 
-* Prerendered pages and how I did that myself during 
+* Prerendered pages and how I did that myself during PWA
 
 * Nuxt and how it's better
 ** Nuxt modes, SPA and universal
@@ -17,7 +17,56 @@
 * Nuxt asyncData, serverMiddleware
 
 * Next experiment server side props
-Same idea
+
+According to the Next docs: _`If you export an async function called getServerSideProps from a page, Next.js will pre-render this page on each request using the data returned by getServerSideProps.`_
+
+But they say this with 'SSR' as a headline. Saying pre-rendering on each request is a bit confusing to me, because it seems more like server side rendering at runtime rather than building it once, because for static content you also have the _**getStaticProps** (Static Generation)_ function.
+
+Anyway, so after reading a log of blogs, I am 99% sure getServerSideProps is SSR and not pre rendered. Okay, so we're going with that and within that function I want a list of countries that are involved in the Covid-19 API and then render them out.
+
+Disclaimer: I use axios for it's convenience in the following examples. It's not about packages, tree shaking or whatever. It's more about showing how different frameworks handle these rendering and async data fetching.
+
+I did that like this: 
+
+```javascript
+
+export async function getServerSideProps(context) {
+    const { data: countries } = await axios.get(
+        'https://api.covid19api.com/countries'
+    )
+    return {
+        props: {
+            countries: countries.sort(({ Country: a }, { Country: b }) =>
+                a < b ? -1 : 1
+            ), // Sort by alphabetical order
+        },
+    }
+}
+
+```
+
+
+Then later I loop through the countries.
+```javascript
+      {countries.map(({ Country, Slug }) => {
+                        if (Country.includes(term)) {
+                            return (
+                                <Link
+                                    key={Slug}
+                                    href="/country/[Slug]"
+                                    as={`/country/${Slug}`}
+                                >
+                                    <li>
+                                        <a>{Country}</a>
+                                    </li>
+                                </Link>
+                            )
+                        }
+                    })}
+```
+
+## Some quick test results, Next SSR, Nuxt SSR Universal, Nuxt PR, and Vue client-side rendering
+Another disclaimer: these tests are just lighthouse audits. They can help with insights, but these were just quick tests and might not represent the most accurate data. Don't take it too serious, it's just a quick overview. I
 
 
 
