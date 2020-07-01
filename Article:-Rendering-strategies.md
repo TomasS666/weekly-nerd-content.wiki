@@ -11,12 +11,22 @@
 
 * Prerendered pages and how I did that myself during PWA
 
-* Nuxt and how it's better
-** Nuxt modes, SPA and universal
+## Checking out CS, SSR and prerendered content in practical examples
+So I can talk about it for ages, sometimes I totally get it and then another concept comes along and I'm lost again for a while.
+But why don't I show you some practical examples of the different ways to render with popular frameworks like Vue, Next and Nuxt?
+I'd like to use the same example in those three frameworks to be able to see how you implement it and then how it impacts performance, maybe SEO and other things.
 
-* Nuxt asyncData, serverMiddleware
+## Client-side rendering with Vu
+## Nuxt
+### Nuxt modes, SPA and universal
+Nuxt has two primary rendering modes which are Universal and SPA. A Single Page App mode is still a bit odd to me within the context of Nuxt. Because if you, shortly said, disable SSR and go full-on SPA, what's the benefit of using Nuxt over Vue or React? Well, I read that you have some additional features out of the box which Vue doesn't have for instance. But those are not it's main benefit. I don't know, it just still feels weird, maybe overkill to use Nuxt with SPA mode, but I didn't explore it fully yet so I might be too fast to judge 
 
-* Next experiment server side props
+### Nuxt SSR or static target
+* When you create a Nuxt project, you can choose between a SSR or a static site target. This means whether you want to Server side render or go fully static.
+
+### Nuxt asyncData, serverMiddleware
+
+### Next experiment server side props
 
 According to the Next docs: _`If you export an async function called getServerSideProps from a page, Next.js will pre-render this page on each request using the data returned by getServerSideProps.`_
 
