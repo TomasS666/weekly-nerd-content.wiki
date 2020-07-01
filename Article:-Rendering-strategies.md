@@ -19,8 +19,49 @@ I'd like to use the same example in those three frameworks to be able to see how
 ## Client-side rendering with Vue
 Let's start of with Vue. This might as well have been React or any other client-side framework. It's more about the approach.
 
+```javascript 
+  data() {
+    return {
+      countries: null
+    };
+  },
+  created: async function() {
+    const { data: countries } = await axios.get(
+      "https://api.covid19api.com/countries"
+    );
 
-Show shortcut ctrl + u, source code is nothing else then id=app, show with nuxt how it goes.
+    this.countries = countries.sort(({ Country: a }, { Country: b }) => {
+      return a < b ? -1 : 1;
+    });
+  }
+```
+
+Okay, to start of, you might notice it or not and to be honest, this is a very simple super light app so you might not see it, but especially when this gets bigger you can notice a jump in the app from a blank state to the actual rendered content. There is a gap before things get rendered. This gapp exists because you're sending an almost empty document to the browser, then it encounters external script that needs to be loaded and interpreted, then the Javascript has to do it's magic, then it has to fetch the data and then finally it can manipulate the DOM and render out the data.
+
+We can illustrate this in a more easy way. With ctrl + u you can see a website's source code. If you do that with an app / website completely dependent on Vue, the source code would look something like this:
+
+```html 
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico">
+    <title>Covid19API</title>
+  <link href="/js/app.js" rel="preload" as="script"><link href="/js/chunk-vendors.js" rel="preload" as="script"></head>
+  <body>
+    <noscript>
+      <strong>We're sorry but hello-world doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  <script type="text/javascript" src="/js/chunk-vendors.js"></script><script type="text/javascript" src="/js/app.js"></script></body>
+</html>
+
+```
+there is no actual content yet, it's just an almost empty document.
 
 
 ## Nuxt
