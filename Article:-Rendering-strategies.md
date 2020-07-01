@@ -169,6 +169,19 @@ Then later I loop through the countries.
 ## Some quick test results, Next SSR, Nuxt SSR Universal, Nuxt PR, and Vue client-side rendering
 Another disclaimer: these tests are just lighthouse audits. They can help with insights, but these were just quick tests and might not represent the most accurate data. Don't take it too serious, it's just a quick overview.
 
+## Vue
+![Vue CSR](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/rendering/Vue.png)
+
+## Nuxt
+## SSR
+![Nuxt SSR]()
+## Prerendered
+![static build](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/rendering/nuxt-static%20-build-audit.png)
+
+## Next
+## SSR
+![next ssr](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/rendering/next-audit.png)
+
 ## Conclusion
 There is not something that's bad or good without a reference. Whether you use prerendering, SSR, client-side rendering or a mix of both us totally depending on your case. You should carefully think about it, but when you can't decide and we're not talking about a production website, I would suggest just trying it out yourself. You can also read related sources below, but some might be opionated, so in the end, it's all about your decisions.
 
