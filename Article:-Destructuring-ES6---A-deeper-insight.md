@@ -35,14 +35,35 @@ const name = programmer['name']
 const age = programmer['age']
 ```
 
+Okay so we define a const or let for every property we need. If you don't know any better, well this is the sad world I lived in hahaha.
+Fortunately I dove into destructuring and I'm here to explain it hopefully in a way that doesn't confuse you as much as it confused me at first.
+
+So you could see destructuring assignments as a syntax to directly extract values out of objects and arrays and assign them to variables [MDN Definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
+
+I'll just show you the way: 
+Since we're now talking about an object and we just want to acces and assign two different values, you use the curly brackets syntax. Don't worry, hopefully later on it makes sense. 
+
+```javascript 
+
+const {name, age} = programmer
+_name_ : _Tomas_
+_age_ : _24_
+```
+
+
+
 Okay but then, we have a format where we want only the first 2 backend languages to be displayed, because there could be many, we just want the first 2 in this case, and let's pretend that for the frontend languages we want everything besides the first item (don't ask me why, it's just an example).
 
 To get the first two items of the backend languages, last year, I'd have done something like this:
 
 Okay let's start with the most ugly way, hey we all started somewhere
 
+```javascript
 const firstLang = programmer['backend_langs'][0]
 const secondLang = programmer['backend_langs'][1]
+```
+
+Some months later after the techtrack I figure it would looked more like this to get the desired result:
 
 ```javascript
 const backend_langs = programmer['backend_langs'].filter((lang, i) => i < 2 )
