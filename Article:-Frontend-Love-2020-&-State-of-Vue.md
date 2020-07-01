@@ -52,22 +52,8 @@ This time when I listen to Sander his story of delivering smaller features faste
 ### Kitze you're not Facebook, don't overthink things
 Kitze had a lot of interesting stuff to tell. One of the best talks if not the best. He talked about us as developers, us as being big egos, rockstars as Vitaly would call them hahaha. How we constantly have to nitpick about things and performance, "while we are not Facebook". Sometimes that extra 4kb package doesn't matter, because we just need it and it makes our lives a milion times better and nobody will care and nobody will notice it because you're not Facebook. He has a point, of course keeping accesibility, perfomance, UX and everything in mind, sometimes we can overengineer and overthink things. We don't have a bilion userbase. We don't have to use Nuxt and GraphQL and Docker to make a simple portfolio. 
 
+![wef](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/kitze-ghandi-quote.jpeg)
 We have to put our ego's aside, sometimes our lighthouse audits aside and don't overengineer all the time. Just make a choice, go with that package when it saves you a lot of time and don't worry about it until you actually are Facebook or something.
-
-#### What I took away from his story
-#### My opinion and experience
-* Familiar,
-* Overengineering
-* 
-
-
-### Practical A11Y for web apps (Bob Bijvoet - Frontend tech lead at ING)
-![no aria](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/ing-dont-use-aria.jpeg)
-
-* EU laws
-* How it made more and more sense during BT and webdesign
-* cool extra challenge
-
 
 ## We expected one wonderful day, we got more
 During the breaks of the first day, we met up with Joost at his stand where he was promoting the new frontend education programme. We helped him out by spreading the word a bit and handing out flyers and spreading them to gain more attention. The least we could do for Joost.
