@@ -13,7 +13,7 @@ Anyways, I was glad to discover I got the chance anyway with some good company. 
 
 I went there in the morning pretty early, left home around 05:30 so I'd have time to get there, find my way there and just have some time left for coffee and to take a look around already. 
 
-On the way there I already found the others one by one. We got in, 
+On the way there I already found the others one by one. We got in, had coffee, talked and went checked out some stands already.
 
 ## Speakers and more indept subjects
 
@@ -22,7 +22,19 @@ Sander made a really inspiring start with his talk and I was totally going along
 
 The times are changing and faster than ever. Sander talked a little about Moore's Law, _oore's law is the observation that the number of transistors in a dense integrated circuit (IC) doubles about every two years._ - [Definition by Wikipedia](https://en.wikipedia.org/wiki/Moore%27s_law)
 
-Scrum and agile, how we forget what it's really about and how we are supposed to do it
+With this he wanted to say that we as technologists change the world really fast. Maybe too fast. And we live in a world where anyone can enter the market anytime. Sander said that Toon for instance was ahead with selling "smart" stuff. And all of the sudden everyone had to sell "smart" stuff. It's a confusing market.
+
+#### Where did it go wrong? 
+Sander said, we add more features, we cope with legacy code and in the end it's all a mess. What should we do?
+According to him we take the whole concept of working agile wrong. That's also something stupid. Not the idea of agile working, but that it works for a company and then everyone has to adopt it per definition and make it a standard because it's hip, not because it actually works. I've had enough of occasions where I worked in a team at work or for school or alone with others. Different experiences, different cases and different approaches, from kanban boards in Jira, to Monday, Trello, Github, all at once as well, it's insane. It can work, but you need more than only a ticket board and I don't think it needs a little flexibility. And as a company you should actually understand what agile working means, etc. etc.
+
+Anyway, that's a little bit of what I encountered, back to Sander, because what is his idea about agile working and SCRUM and other methods.
+Well, Sander says we are still thinking too big. He thinks we should deliver even smaller
+
+
+## Connection to webdesign, UCD, actually design in general 
+It's funny to see all the things I've learned over the course of now about 3 years, coming together. Still links are being made, very important onces. 
+This time when I listen to Sander his story of delivering smaller features faster, making smaller steps 
 
 #### What I took away from his story
 #### My opinion and experience
