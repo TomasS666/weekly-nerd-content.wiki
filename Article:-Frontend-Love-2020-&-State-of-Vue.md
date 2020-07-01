@@ -1,5 +1,4 @@
-## Table of contents
-
+![banner](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/FEDL.jpeg)
 # Frontend Love 2020, day 1
 
 ## Intro
@@ -64,11 +63,10 @@ I thought about it a moment, because I have to say talks from 09:00 till around 
 
 # State of Vue
 
-## Speakers and more indept subjects
-
 ### Vue Evan You
-* Cool story, harder to follow along when you're not too familiar with deeper concepts of Vue.
-* Now I am in the meantime
+[evanyoustateofvue](https://github.com/TomasS666/weekly-nerd-content/blob/master/images/FRONTENDLOVE/EvanYou.jpeg)
+Evan You, creator of Vue was there to kick-off the day with his introduction to Vue 3. It was an interesting talk, but some things were a little hard to understand. I mean, I wasn't familiar with some technical terms and features, but I wasn't alone and I his talk came across. Then again, this was one of those talks where it was all about the new Vue. It wasn't about developers or softskills or something else. It was purely an introduction to Vue 3 and at which stage they are, where they want to go, what they want to implement, how we as a community can colaborate, etc.
+
 
 ## My coolest experience
 ### Dude met hiphop lyrics NLP
