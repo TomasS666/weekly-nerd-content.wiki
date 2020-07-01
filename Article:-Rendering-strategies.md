@@ -17,11 +17,15 @@ But why don't I show you some practical examples of the different ways to render
 I'd like to use the same example in those three frameworks to be able to see how you implement it and then how it impacts performance, maybe SEO and other things.
 
 ## Client-side rendering with Vue
+Let's start of with Vue. This might as well have been React or any other client-side framework. It's more about the approach.
+
+
+Show shortcut ctrl + u, source code is nothing else then id=app, show with nuxt how it goes.
 
 
 ## Nuxt
 ### Nuxt modes, SPA and universal
-Nuxt has two primary rendering modes which are Universal and SPA. A Single Page App mode is still a bit odd to me within the context of Nuxt. Because if you, shortly said, disable SSR and go full-on SPA, what's the benefit of using Nuxt over Vue or React? Well, I read that you have some additional features out of the box which Vue doesn't have for instance. But those are not it's main benefit. I don't know, it just still feels weird, maybe overkill to use Nuxt with SPA mode, but I didn't explore it fully yet so I might be too fast to judge 
+Nuxt has two primary rendering modes which are Universal and SPA. A Single Page App mode is still a bit odd to me within the context of Nuxt. Because if you, shortly said, disable SSR and go full-on SPA, what's the benefit of using Nuxt over Vue or React? Well, I read that you have some additional features out of the box which Vue doesn't have for instance. But those are not it's main benefit. I don't know, it just still feels weird, maybe overkill to use Nuxt with SPA mode, but I didn't explore SPA mode fully yet so I might be too fast to judge 
 
 ### Nuxt SSR or static target
 * When you create a Nuxt project, you can choose between a SSR or a static site target. This means whether you want to Server side render or go fully static.
@@ -49,11 +53,24 @@ export default {
     )
 
     return {
-      countries
+      // Sort countries by destructed Country names
+      countries: countries.sort(({ Country: a }, { Country: b }) => {
+         return a < b ? -1 : 1;
+      });
     }
   }
 }
 </script>
+```
+
+The next step is then to loop through this data in the Vue template like this: 
+
+```javascript
+<ul id="example-1">
+   <li v-for="country in countries" :key="country.Country.Slug">
+     {{ country.Country }}
+   </li>
+</ul>
 ```
 
 ### Nuxt serverInit
