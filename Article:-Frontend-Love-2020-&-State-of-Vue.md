@@ -4,6 +4,13 @@
 
 ## Intro
 Somewhere during the first weeks of the minor, Joost Faber caught my attention on Slack. He had tickets for the Frontend Love conference.
+
+First I thought, I wouldn't have a chance, everyone wouldn't want to miss out on something so cool like that. But I tried it anyway and let Joost know I was very interested. A week passed and I thought that so many people would respond that the chances were low that I'd be one of the 5. 
+
+Until I was surprised that Joost actually had tickets left over and did a second attempt of offering the 3 tickets that were still there. Pleasant surprise, but really a surprise. I thought, we're with around 40/50 people who chose a frontend development minor, who wouldn't want to take this chance. But maybe people didn't want to in their vacation or had to work or something else. 
+
+Anyways, I was glad to discover I got the chance anyway with some good company. Robert, Deanna and the second day Kris as well. 
+
 * Tickets from Joost, thanks again
 * Opertunnity you can't let that one slide
 * My expaction
