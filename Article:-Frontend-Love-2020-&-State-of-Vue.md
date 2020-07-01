@@ -43,19 +43,14 @@ So what does agile mean then?
 * Accept that we are not in a world that is very planable
 * Solve one small problem every day
 
-And that's good agile working according to Sander.
-
-
-
+And that's good agile working.
 
 ## Connection to webdesign, UCD, actually design in general 
 It's funny to see all the things I've learned over the course of now about 3 years, coming together. Still links are being made, very important onces. 
-This time when I listen to Sander his story of delivering smaller features faster, making smaller steps 
-
-#### What I took away from his story
-#### My opinion and experience
+This time when I listen to Sander his story of delivering smaller features faster, making smaller steps I had to think about webdesign and UCD and other courses and I thought, by doing these smaller steps in combination with involving the users as soon and as much as possible in your design, maybe we can get closer to a more rich designs and better ways to accomplish great UX.
 
 ### Kitze you're not Facebook, don't overthink things
+
 #### What I took away from his story
 #### My opinion and experience
 * Familiar,
