@@ -50,6 +50,9 @@ It's funny to see all the things I've learned over the course of now about 3 yea
 This time when I listen to Sander his story of delivering smaller features faster, making smaller steps I had to think about webdesign and UCD and other courses and I thought, by doing these smaller steps in combination with involving the users as soon and as much as possible in your design, maybe we can get closer to a more rich designs and better ways to accomplish great UX.
 
 ### Kitze you're not Facebook, don't overthink things
+Kitze had a lot of interesting stuff to tell. One of the best talks if not the best. He talked about us as developers, us as being big egos, rockstars as Vitaly would call them hahaha. How we constantly have to nitpick about things and performance, "while we are not Facebook". Sometimes that extra 4kb package doesn't matter, because we just need it and it makes our lives a milion times better and nobody will care and nobody will notice it because you're not Facebook. He has a point, of course keeping accesibility, perfomance, UX and everything in mind, sometimes we can overengineer and overthink things. We don't have a bilion userbase. We don't have to use Nuxt and GraphQL and Docker to make a simple portfolio. 
+
+We have to put our ego's aside, sometimes our lighthouse audits aside and don't overengineer all the time. Just make a choice, go with that package when it saves you a lot of time and don't worry about it until you actually are Facebook or something.
 
 #### What I took away from his story
 #### My opinion and experience
