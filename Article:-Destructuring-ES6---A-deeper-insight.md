@@ -6,8 +6,17 @@ I'm talking about ```destructuring assignments```.
 What was once unknown territory and a little bit of magic, is now something I use on a daily base and it can make things a lot more readable, cleaner and simply more convenient.
 
 ## Why destructuring? 
-* More elegant
-*
+Okay, it's more elegant to me because it's less verbose. But besides that, let me provide you with a simple example to explain what destructioning helps us with:
+
+Let's say you have a object like the following:
+
+```javascript 
+const person = {
+      firstName: "Tomas, 
+    
+
+} 
+``` 
 
 ## Objects 
 
