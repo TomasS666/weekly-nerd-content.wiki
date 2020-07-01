@@ -16,7 +16,9 @@ So I can talk about it for ages, sometimes I totally get it and then another con
 But why don't I show you some practical examples of the different ways to render with popular frameworks like Vue, Next and Nuxt?
 I'd like to use the same example in those three frameworks to be able to see how you implement it and then how it impacts performance, maybe SEO and other things.
 
-## Client-side rendering with Vu
+## Client-side rendering with Vue
+
+
 ## Nuxt
 ### Nuxt modes, SPA and universal
 Nuxt has two primary rendering modes which are Universal and SPA. A Single Page App mode is still a bit odd to me within the context of Nuxt. Because if you, shortly said, disable SSR and go full-on SPA, what's the benefit of using Nuxt over Vue or React? Well, I read that you have some additional features out of the box which Vue doesn't have for instance. But those are not it's main benefit. I don't know, it just still feels weird, maybe overkill to use Nuxt with SPA mode, but I didn't explore it fully yet so I might be too fast to judge 
@@ -24,7 +26,11 @@ Nuxt has two primary rendering modes which are Universal and SPA. A Single Page 
 ### Nuxt SSR or static target
 * When you create a Nuxt project, you can choose between a SSR or a static site target. This means whether you want to Server side render or go fully static.
 
-### Nuxt asyncData, serverMiddleware
+### Nuxt asyncData
+```javascript
+
+### Nuxt serverInit
+Nuxt also provides a way to handover data 
 
 ### Next experiment server side props
 
@@ -76,9 +82,10 @@ Then later I loop through the countries.
 ```
 
 ## Some quick test results, Next SSR, Nuxt SSR Universal, Nuxt PR, and Vue client-side rendering
-Another disclaimer: these tests are just lighthouse audits. They can help with insights, but these were just quick tests and might not represent the most accurate data. Don't take it too serious, it's just a quick overview. I
+Another disclaimer: these tests are just lighthouse audits. They can help with insights, but these were just quick tests and might not represent the most accurate data. Don't take it too serious, it's just a quick overview.
 
-
+## Conclusion
+There is not something that's bad or good without a reference. Whether you use prerendering, SSR, client-side rendering or a mix of both us totally depending on your case. You should carefully think about it, but when you can't decide and we're not talking about a production website, I would suggest just trying it out yourself. You can also read related sources below, but some might be opionated, so in the end, it's all about your decisions.
 
 ## References
 [Client-side vs Server-side vs Pre-rendering for Web Apps](https://www.toptal.com/front-end/client-side-vs-server-side-pre-rendering)  
