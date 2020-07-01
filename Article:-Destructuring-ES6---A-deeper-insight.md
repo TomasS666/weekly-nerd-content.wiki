@@ -77,12 +77,20 @@ Okay so, we are still talking about an array within an object. So we first have 
 
 Usually with destructuring, when you are already talking about the array itself, you could do something like this: 
 
-```javascrip
+```javascript
 const [first_item] = backend_langs // OUTPUT: PHP
 ```
-Notice the regular brackets here because we are talking about extracting the value out of an array.
+Notice the regular brackets here because we are talking about extracting the value out of an array. And here it doesn't really matter what you call ```first_item```, you could call it ```little_sh*t``` and it would still work, because we're talking more about the place / index within the array then about accessing a property of an object. So just, quick reminder, for object properties the name matters, for arrays not per se.
 
+But we're talking about an array that's part of the object. So we first need to get to that array, and since we're now talking about an object again at the top level we need to curly bracket syntax.
+
+```javascript
 const { backend_langs: [first] } = programmer
+```
+
+Okay, so see it like this, we first need to get into the backend_langs and from there we want the first item. Now ```PHP```is assigned as a value to the ```first``` const. Yes, it can be a little confusing, for instance, if you think you got backend_langs assigned now as wel, you're wrong. See it more like a little way of showing how your value is nested, a little blueprint, a little structure. That's how I started to see it. Maybe you think, what is this guy talking about. Then you know the way out right haha.
+
+Okay so stay with me. 
 
 
 ## Objects 
