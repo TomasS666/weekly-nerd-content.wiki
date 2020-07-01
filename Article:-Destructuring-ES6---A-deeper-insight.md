@@ -19,7 +19,7 @@ const programmer = {
 } 
 ``` 
 
-Now you need a template to output the following: 
+Now you need a template to output the following:   
 ```Tomas is 24 years old and knows backend languages like PHP and NodeJS, and frontend languages like HTML5, CSS3 and Javascript (ES6^)```
 
 Now to start off, with my name and age. I'd usually do something like this: 
@@ -50,8 +50,9 @@ console.log(`${name} is ${age} years old...`)
 //OUTPUT: Tomas is 24 years old...
 ```
 
+Okay, to keep it simple, you see the property you need, it's called name and the other is age. The syntax works like this, you need to define the exact name of that property within the curly braces to be able to assign it. And that is automatically the name of your const variable in this case. 
 
-
+## Now we do some crazy array destructuring
 Okay but then, we have a format where we want only the first 2 backend languages to be displayed, because there could be many, we just want the first 2 in this case, and let's pretend that for the frontend languages we want everything besides the first item (don't ask me why, it's just an example).
 
 To get the first two items of the backend languages, last year, I'd have done something like this:
@@ -68,6 +69,21 @@ Some months later after the techtrack I figure it would looked more like this to
 ```javascript
 const backend_langs = programmer['backend_langs'].filter((lang, i) => i < 2 )
 ```
+
+Now with destructuring, first of all to acces the first item of the backend_langs array, we can do something like this:
+Disclaimer: sometimes it's overkill, it's again an example
+
+Okay so, we are still talking about an array within an object. So we first have to get into the array to be able to point out the first.
+
+Usually with destructuring, when you are already talking about the array itself, you could do something like this: 
+
+```javascrip
+const [first_item] = backend_langs // OUTPUT: PHP
+```
+Notice the regular brackets here because we are talking about extracting the value out of an array.
+
+const { backend_langs: [first] } = programmer
+
 
 ## Objects 
 
