@@ -20,7 +20,7 @@ const programmer = {
 ``` 
 
 Now you need a template to output the following: 
-```Tomas is 24 and knows backend languages like PHP and NodeJS, and frontend languages like HTML5, CSS3 and Javascript (ES6^)```
+```Tomas is 24 years old and knows backend languages like PHP and NodeJS, and frontend languages like HTML5, CSS3 and Javascript (ES6^)```
 
 Now to start off, with my name and age. I'd usually do something like this: 
 
@@ -46,8 +46,8 @@ Since we're now talking about an object and we just want to acces and assign two
 ```javascript 
 
 const {name, age} = programmer
-_name_ : _Tomas_
-_age_ : _24_
+console.log(`${name} is ${age} years old...`)
+//OUTPUT: Tomas is 24 years old...
 ```
 
 
