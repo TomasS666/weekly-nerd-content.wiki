@@ -15,12 +15,12 @@ const programmer = {
       name: "Tomas",
       age: 24,
       backend_langs: ['PHP', 'NodeJS', 'Python'],
-      front_langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
+      frontend_langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
 } 
 ``` 
 
 Now you need a template to output the following:   
-```Tomas is 24 years old and knows backend languages like PHP and NodeJS, and frontend languages like HTML5, CSS3 and Javascript (ES6^)```
+```Tomas is 24 years old and knows backend languages like PHP and NodeJS, and frontend languages like CSS3 and Javascript (ES6^)```
 
 Now to start off, with my name and age. I'd usually do something like this: 
 
@@ -98,39 +98,90 @@ Now we don't want the first item, we want the first two:
 const { backend_langs: [first, second] } = programmer
 ```
 
-So, now imagine this, the second item with the index of 1 is NodeJS, so if you imagine ```['PHP', 'NodeJS', ...]``` and ```[first, second]``` first is now PHP and second is now NodeJS.
+So, now imagine this, the second item with the index of 1 is NodeJS, so if you imagine ```['PHP', 'NodeJS']``` and ```[first, second]``` first is now PHP and second is now NodeJS.
 
 Perfect, now we have the first and second item of the array.
 
-
-## Ending result
+Now for two more steps. First we go to the second array, this is a similiar situation, but a little different.
+Because now we want everything besides the first item.. Now can we skip items? Oh hell yes. We do that simply with a comma:
 
 ```javascript
-const {
-  name,
-  age,
-backend_langs: [first_BE_lang, second_BE_lang],
-frontend_langs: [, ...others_FE_langs]
-} = programmer 
-
-console.log(`
+const { frontend_langs: [, second, third] } = programmer
 ```
 
+This way we kinda say, hey this comma represents an index I don't want to have. 
 
-## Objects 
+Now to skip the first two items, you can do this, you do the math:
+```javascript
+const { frontend_langs: [,, third] } = programmer
+```
 
-## Arrays 
-### First item
-### Rest / spread 
-### Skip item 
+Okay but, what if we had 20 coding languages and we wanted to skip the first one?: 
 
-## Nested destructuring
-## Rename
+```javascript
+const { frontend_langs: [, second, third, fourth, fifth, ... oooh no, let's not do this.
+```
 
-## Param destructuring 
-### Functions, so also callbacks for map, filter, reduce
+Okay, it might still be a little weird of a use case, but it's about the destructuring possibilities.
+But if we want to skip the first and then get all the others, don't worry, we have the spread syntax.
 
-## Handling of undefined values? try catch? Default value? 
+We could do it like this: 
+
+```javascript
+const { frontend_langs: [, ...the_other_20] } = programmer
+```
+
+Now ```the_other_20 ``` is an array itself with all the values in it. But you skipped the first one, so that one is not in it.
+
+Endless possibilities!
+
+Now a last thing. You might be thinking, okay but I accessed the name property and that holds 'Tomas'. But I don't want to call my variable name, I think of it more like a firstName (but hey, the programmer API just delivered an object with a name prop, not firstName). Usually you'd just give your const a name and then assign the value to it, but as I said, when destructuring an object, you really need to call out the property the way it is and that's your variable name as well. But, ES6 got you covered anyway. If you'd like to acces name and rename it firstName, you can do that like this: 
+
+```javascript
+const {name: firstName, age} = programmer
+
+// name is nothing,
+// firstName is Tomas
+// age is still 24
+
+```
+
+## At last, you could grab them together and make one big destructuring assignment to cover all the above:
+
+```javascript
+const programmer = {
+  name: "Tomas",
+  age: 24,
+  backend_langs: ['PHP', 'NodeJS', 'Python'],
+  frontend_langs: ['HTML5', 'CSS3', 'Javascript (ES6^)']
+}
+
+
+const {
+  name: firstName,
+  age,
+  backend_langs: [first_BE_lang, second_BE_lang],
+  frontend_langs: [, ...other_FE_langs]
+} = programmer
+
+console.log(`${name} is ${age} years old and knows backend languages like ${first_BE_lang} and ${second_BE_lang}, and frontend languages like ${other_FE_langs.join(', ')} and others.`)
+```
+
+Well that was that. A last thing aside this example is the destructuring of parameters.
+
+Say you have an array of programmer objects and you want to map over all the names, you could do that like this:
+
+```javascript
+const names = programmers.map(programmer => {
+  return programmer.name
+})
+```
+
+But, come on, we can also destructure this hahaha (not always a good idea, think for yourself)
+```javascript
+const names = programmers.map({name} => name)
+```
+See, this way we destructure the name property of every array item and return that directly as the value to be within the new array of names.
 
 ## Practical examples 
 ### React side-project
@@ -152,6 +203,8 @@ export async function getServerSideProps (context) {
 ```
 
 Okay and now we use that data in action to render it. 
+
+Hey, check it out, we can even use destructuring for params. That's insane right? 
 
 ```javascript
 export default function Country ({ country_data: { Country, Cases } }) {
