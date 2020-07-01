@@ -18,6 +18,10 @@ On the way there I already found the others one by one. We got in,
 ## Speakers and more indept subjects
 
 ### Sander Hoogendoorn - Chief architect at Quby
+Sander made a really inspiring start with his talk and I was totally going along in his story. It wasn't about plain programming or code, but how we are as developers and designers and why we do what we do and how we can move forward in a constantly changing world.
+
+The times are changing and faster than ever. Sander talked a little about Moore's Law, _oore's law is the observation that the number of transistors in a dense integrated circuit (IC) doubles about every two years._ - [Definition by Wikipedia](https://en.wikipedia.org/wiki/Moore%27s_law)
+
 Scrum and agile, how we forget what it's really about and how we are supposed to do it
 
 #### What I took away from his story
