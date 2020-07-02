@@ -179,7 +179,7 @@ const names = programmers.map(programmer => {
 
 But, come on, we can also destructure this hahaha (not always a good idea, think for yourself)
 ```javascript
-const names = programmers.map({name} => name)
+const names = programmers.map(({name}) => name)
 ```
 See, this way we destructure the name property of every array item and return that directly as the value to be within the new array of names.
 
