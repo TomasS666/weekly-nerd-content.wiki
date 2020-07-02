@@ -135,7 +135,7 @@ Now ```the_other_20 ``` is an array itself with all the values in it. But you sk
 
 Endless possibilities!
 
-Now a last thing. You might be thinking, okay but I accessed the name property and that holds 'Tomas'. But I don't want to call my variable name, I think of it more like a firstName (but hey, the programmer API just delivered an object with a name prop, not firstName). Usually you'd just give your const a name and then assign the value to it, but as I said, when destructuring an object, you really need to call out the property the way it is and that's your variable name as well. But, ES6 got you covered anyway. If you'd like to acces name and rename it firstName, you can do that like this: 
+Now a last thing. You might be thinking, okay but I accessed the name property and that holds 'Tomas'. But I don't want to call my variable ```name```, I think of it more like a ```firstName``` (but hey, the programmer API just delivered an object with a name prop, not firstName). Usually you'd just give your const a name and then assign the value to it, but as I said, when destructuring an object, you really need to call out the property the way it is and that's your variable name as well. But, ES6 got you covered anyway. If you'd like to acces name and rename it firstName, you can do that like this: 
 
 ```javascript
 const {name: firstName, age} = programmer
@@ -164,7 +164,7 @@ const {
   frontend_langs: [, ...other_FE_langs]
 } = programmer
 
-console.log(`${name} is ${age} years old and knows backend languages like ${first_BE_lang} and ${second_BE_lang}, and frontend languages like ${other_FE_langs.join(', ')} and others.`)
+console.log(`${firstName} is ${age} years old and knows backend languages like ${first_BE_lang} and ${second_BE_lang}, and frontend languages like ${other_FE_langs.join(', ')} and others.`)
 ```
 
 Well that was that. A last thing aside this example is the destructuring of parameters.
